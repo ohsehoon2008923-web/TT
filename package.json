@@ -1,0 +1,3 @@
+{ "name": "kakaobot", "version": "1.0.0", "private": true,
+  "scripts": { "start": "node index.js", "test-console": "node index.js --console" },
+  "dependencies": { "@napi-rs/canvas": "^0.1.80" }, "engines": { "node": ">=20" } }
